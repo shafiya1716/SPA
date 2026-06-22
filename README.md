@@ -1,10 +1,12 @@
-# NoSQL MongoDB Project
+# Student Performance Analysis (SPA)
 
 A CLI-based CRUD application for student management using MongoDB with GridFS for file storage.
 
 ## Features
 
 - **CRUD operations**: Insert, view, update, delete student records
+- **Search**: Find students by name or marks range
+- **Statistics**: Average marks, pass percentage, highest/lowest scores
 - **File management**: Upload, list, download files via GridFS
 - **Data import**: Import student data from JSON and CSV files
 - **Visualization**: Bar chart of student marks using matplotlib
@@ -27,8 +29,8 @@ A CLI-based CRUD application for student management using MongoDB with GridFS fo
 
 ```
 1.Insert  2.View  3.Update  4.Delete
-5.Upload File  6.List Files  7.Download File
-8.Import JSON  9.Import CSV  10.Show Graph  0.Exit
+5.Search  6.Stats  7.Upload File  8.List Files
+9.Download File  10.Import JSON  11.Import CSV  12.Show Graph  0.Exit
 ```
 
 ## Sample Data
